@@ -2,44 +2,41 @@
 const projectsData = [
     {
         id: 1,
-        title: "The Void Gallery : 비움의 미술관",
-        category: "cultural",
-        year: "2025.Fall (4학년 2학기)",
-        location: "서울시 종로구 삼청동 일대",
-        area: "연면적 2,450 ㎡ / 지하 1층, 지상 3층",
-        structure: "철근콘크리트 구조 + 내후성 강판(Corten Steel)",
-        concept: "도시의 복잡한 시각적 자극을 비워내고, 자연의 빛과 그림자만을 전시의 배경으로 삼는 도심형 갤러리입니다. 사괴석 담장으로 둘러싸인 침상형 중정(Sunken Courtyard)과 최상층 탑라이트(Top-light)를 통해 시간의 흐름에 따라 변화하는 빛의 궤적을 실내로 끌어들였습니다.",
+        title: "ATTACCA : 상처와 치유의 악장",
+        category: "residential",
+        year: "Studio Project 01",
+        location: "설계 스튜디오 대상지",
+        area: "상세 패널 참조",
+        structure: "노출콘크리트 + 루버 시스템",
+        concept: "쉼 없이 다음 악장으로 바로 이어서 진행하는 'ATTACCA'처럼, 기억의 막장을 끊지 않고 상처와 치유를 연속적으로 담아내는 공간을 계획했습니다. 빛의 유입과 보이드를 통하여 정서적 회복과 치유를 경험하도록 설계된 주거 공간입니다.",
         images: [
-            "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
-            "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+            "images/project1_attacca.jpg"
         ]
     },
     {
         id: 2,
-        title: "Vertical Nexus : 수직 입체 보행로 및 복합 도서관",
-        category: "urban",
-        year: "2025.Spring (4학년 1학기)",
-        location: "서울시 용산구 철도차량기지 인근",
-        area: "대지면적 12,000 ㎡ / 연면적 15,300 ㎡",
-        structure: "강구조(Steel Truss) 트러스 브릿지 시스템",
-        concept: "100년 넘게 도심을 동서로 갈라놓았던 지상 철도망 상부를 입체 보행 브릿지로 연결하고, 브릿지 내부에 시민들을 위한 개방형 계단식 도서관을 통합했습니다. 단절된 주거지와 상업지를 잇는 인프라스트럭처이자 입체 공원 역할을 수행합니다.",
+        title: "獨立 : 떠나기 위한 돛이자, 머물기 위한 그늘",
+        category: "public",
+        year: "Studio Project 02",
+        location: "도심 커뮤니티 거점 부지",
+        area: "상세 패널 참조",
+        structure: "철골 목구조 하이브리드 + 패브릭 텐실 캐노피",
+        concept: "자립을 준비하는 이들에게 새로운 항해를 위한 돛이 되어주고, 지친 일상에 잠시 머무를 수 있는 넉넉한 그늘을 제공합니다. 층별 오픈 테라스와 입체적인 동선 배치를 통해 개인의 프라이버시와 커뮤니티의 공존을 도모했습니다.",
         images: [
-            "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-            "https://images.unsplash.com/photo-1519999482648-25049ddd37b1?auto=format&fit=crop&w=1200&q=80"
+            "images/project2_independent.jpg"
         ]
     },
     {
         id: 3,
-        title: "Courtyard In-between : 사유의 중정 주택",
-        category: "residential",
-        year: "2024.Fall (3학년 2학기)",
-        location: "경기도 파주시 헤이리 예술마을",
-        area: "연면적 320 ㎡ / 지상 2층",
-        structure: "중목구조(Glulam) + 삼나무 탄화목 외벽",
-        concept: "할아버지, 부모, 손자 3세대가 함께 거주하되 독립적인 프라이버시를 유지하도록 ㄷ자형 매스 배치를 적용했습니다. 중심의 비워진 중정을 매개로 시선은 교차하지만 물리적 동선은 층별로 완충 공간을 거쳐 자연과 호흡하도록 계획했습니다.",
+        title: "동행 (同行) : 숲에게 길을 묻다",
+        category: "cultural",
+        year: "Studio Project 03",
+        location: "도시 녹지축 연계 부지",
+        area: "지상 다층 복합문화시설",
+        structure: "철근콘크리트 + 다이아그리드(Diagrid) 입체 외피",
+        concept: "자연의 숲과 나무의 생장 패턴에서 착안한 기하학적 외피와 내부를 관통하는 붉은 수직 리본 동선이 특징입니다. 도시인들이 숲을 거닐듯 수직으로 유영하며 예술과 문화를 향유하고 서로 공명하는 입체적 문화 플랫폼입니다.",
         images: [
-            "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-            "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+            "images/project3_accompany.jpg"
         ]
     }
 ];

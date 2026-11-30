@@ -27,6 +27,7 @@
         <nav class="nav">
             <a href="curriculum.html" style="color: var(--accent); font-weight: 700;">📖 수업로드맵</a>
             <a href="#about">About us</a>
+            <a href="#projects">Projects</a>
             <a href="#viewer-section">3D Massing</a>
             <a href="#design-rationale">Design Rationale</a>
             <a href="#contact" class="btn-nav">Contact</a>
@@ -46,10 +47,8 @@
                     빛과 공허(Void), 그리고 도시의 물리적 연속성을 탐구하며 단순한 형태적 미학을 넘어 사람과 커뮤니티가 호흡하는 장소성을 설계합니다.
                 </p>
                 <div class="hero-actions">
-                    <a href="#viewer-section" class="btn-primary">3D 매스 둘러보기</a>
-                    <a href="#design-rationale" class="btn-secondary">
-                        <span class="sparkle">✦</span> 관점별 30초 핵심 브리핑
-                    </a>
+                    <a href="#projects" class="btn-primary">작품 둘러보기</a>
+                    <a href="#viewer-section" class="btn-secondary">3D 매스 둘러보기</a>
                 </div>
             </div>
             <div class="hero-stats">
@@ -68,7 +67,72 @@
             </div>
         </section>
 
+        <!-- Projects Filter & Gallery -->
+        <section class="projects-section" id="projects">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Selected Projects</h2>
+                    <p class="section-sub">김수현 학부 설계 스튜디오 및 건축 포트폴리오 패널</p>
+                </div>
+            </div>
 
+            <!-- Project Cards Grid -->
+            <div class="projects-grid">
+                <!-- Project 1: ATTACCA -->
+                <article class="project-card" onclick="openProjectModal(1)">
+                    <div class="project-thumb">
+                        <img src="images/project1_attacca.jpg" alt="ATTACCA" loading="lazy">
+                        <div class="project-overlay">
+                            <span>패널 원본 & 상세 해설 보기 ↗</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-cat">Residential / Studio</span>
+                            <span class="project-year">Project 01</span>
+                        </div>
+                        <h3 class="project-name">ATTACCA : 상처와 치유의 악장</h3>
+                        <p class="project-summary">"쉼 없이 다음 악장으로 바로 이어서 진행한다." 이 집은 기억의 막장을 끊지 않는다. 상처와 치유를 연속으로 끊임없이 연주하는 공간 계획안</p>
+                    </div>
+                </article>
+
+                <!-- Project 2: 獨立 -->
+                <article class="project-card" onclick="openProjectModal(2)">
+                    <div class="project-thumb">
+                        <img src="images/project2_independent.jpg" alt="獨立" loading="lazy">
+                        <div class="project-overlay">
+                            <span>패널 원본 & 상세 해설 보기 ↗</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-cat">Public / Community</span>
+                            <span class="project-year">Project 02</span>
+                        </div>
+                        <h3 class="project-name">獨立 : 떠나기 위한 돛이자, 머물기 위한 그늘</h3>
+                        <p class="project-summary">도시 맥락 속에서 자립과 소통을 상징하는 건축적 돛과 그늘을 통해 청년과 지역사회를 유기적으로 연결하는 복합 공간 설계</p>
+                    </div>
+                </article>
+
+                <!-- Project 3: 동행 -->
+                <article class="project-card" onclick="openProjectModal(3)">
+                    <div class="project-thumb">
+                        <img src="images/project3_accompany.jpg" alt="동행 同行" loading="lazy">
+                        <div class="project-overlay">
+                            <span>패널 원본 & 상세 해설 보기 ↗</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-cat">Cultural / Urban</span>
+                            <span class="project-year">Project 03</span>
+                        </div>
+                        <h3 class="project-name">동행 (同行) : 숲에게 길을 묻다</h3>
+                        <p class="project-summary">유기적인 외피 그리드와 중앙 보이드, 역동적인 수직 동선 체계를 통해 자연과 인간이 공명하며 성장하는 입체 문화 거점 공간</p>
+                    </div>
+                </article>
+            </div>
+        </section>
 
         <!-- 3D Massing & Design Inspection Section -->
         <section class="viewer-section" id="viewer-section">
