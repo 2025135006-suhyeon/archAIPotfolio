@@ -3,40 +3,73 @@ const projectsData = [
     {
         id: 1,
         title: "ATTACCA : 상처와 치유의 악장",
+        subtitle: "쉼 없이 다음 악장으로 바로 이어서 진행한다",
         category: "residential",
-        year: "Studio Project 01",
-        location: "설계 스튜디오 대상지",
-        area: "상세 패널 참조",
-        structure: "노출콘크리트 + 루버 시스템",
-        concept: "쉼 없이 다음 악장으로 바로 이어서 진행하는 'ATTACCA'처럼, 기억의 막장을 끊지 않고 상처와 치유를 연속적으로 담아내는 공간을 계획했습니다. 빛의 유입과 보이드를 통하여 정서적 회복과 치유를 경험하도록 설계된 주거 공간입니다.",
-        images: [
-            "images/project1_attacca.jpg"
+        year: "스튜디오 설계 프로젝트 01",
+        location: "성남시 분당구 백현동 일대",
+        area: "지상 2층, 지하 1층 주거공간 / 중정 및 옥상 테라스",
+        structure: "철근콘크리트 구조 (노출콘크리트 마감) + 루버 일조 제어 시스템",
+        specs: [
+            { label: "대지위치", val: "성남시 분당구 백현동 일대" },
+            { label: "지역지구", val: "제1종전용주거지역, 지구단위계획구역" },
+            { label: "주용도", val: "단독주택 (중정형 힐링 레지던스)" },
+            { label: "건축규모", val: "지하 1층 / 지상 2층, 최고높이 9.8m" },
+            { label: "주요구조", val: "철근콘크리트(RC) + 수직 루버 스크린" },
+            { label: "공간특징", val: "사계절 중정, 선큰 가든, 스킵플로어, 천창(Top-light)" }
+        ],
+        concept: "음악 용어인 'ATTACCA(악장과 악장 사이를 쉼 없이 바로 이어서 연주하는 기법)'에서 착안하여, 거주자의 삶에서 '기억의 막장을 끊지 않고 상처와 치유를 연속적으로 이어 마주하는 집'을 계획했습니다.<br><br>외부에 대해서는 견고한 노출콘크리트 매스로 사적 영역을 보호하며, 중심부에 자연광이 쏟아지는 사계절 중정과 선큰 가든, 수직 루버를 배치하여 시간과 계절에 따라 변화하는 빛의 궤적 속에서 심리적 치유와 일상의 회복을 누릴 수 있도록 구성하였습니다.",
+        panelImage: "images/project1_attacca.jpg",
+        detailImages: [
+            { src: "images/p1_render_night.jpg", title: "야경 투시도 (Night Exterior Rendering)" },
+            { src: "images/p1_axonometric.jpg", title: "층별 엑소노메트릭 분해 다이어그램 (Axonometric Process)" },
+            { src: "images/p1_floorplans.jpg", title: "도면 및 단면 상세 (Plans & Sections)" }
         ]
     },
     {
         id: 2,
         title: "獨立 : 떠나기 위한 돛이자, 머물기 위한 그늘",
+        subtitle: "자립을 향한 항해와 쉼을 품은 도심 복합공간",
         category: "public",
-        year: "Studio Project 02",
-        location: "도심 커뮤니티 거점 부지",
-        area: "상세 패널 참조",
-        structure: "철골 목구조 하이브리드 + 패브릭 텐실 캐노피",
-        concept: "자립을 준비하는 이들에게 새로운 항해를 위한 돛이 되어주고, 지친 일상에 잠시 머무를 수 있는 넉넉한 그늘을 제공합니다. 층별 오픈 테라스와 입체적인 동선 배치를 통해 개인의 프라이버시와 커뮤니티의 공존을 도모했습니다.",
-        images: [
-            "images/project2_independent.jpg"
+        year: "스튜디오 설계 프로젝트 02",
+        location: "경기도 성남시 분당구 정자동 219-4 일원",
+        area: "대지 1,711.7㎡ / 연면적 2,858.59㎡ (지하면적 698.97㎡)",
+        structure: "일반철골구조 + 집성목(Glulam) + 텐실 패브릭 루프",
+        specs: [
+            { label: "대지위치", val: "경기도 성남시 분당구 정자동 219-4 일원" },
+            { label: "대지면적", val: "1,711.70 ㎡" },
+            { label: "건축면적", val: "약 960 ~ 1,013 ㎡" },
+            { label: "연면적", val: "2,858.59 ㎡ (지하면적 698.97 ㎡)" },
+            { label: "건폐율 / 용적률", val: "건폐율 59.2% / 용적률 145.86%" },
+            { label: "주요구조 / 층수", val: "철골구조 + 목구조 하이브리드 / 지하 1층, 지상 4층" }
+        ],
+        concept: "<strong>Core Question:</strong> 학교, 주거, 공원, 상업시설이 밀집된 정자동 일대에서 '개인의 다름과 독립성을 지키면서도 어떻게 자연스럽게 공존하고 교류할 것인가?'라는 물음에서 출발했습니다.<br><br>자립(獨立)을 준비하고 새로운 세상으로 나아가는 청년들에게는 <strong>'떠나기 위한 힘찬 돛'</strong>이 되어주고, 바쁜 도시 일상에 지친 이들에게는 잠시 쉬어갈 수 있는 <strong>'머물기 위한 그늘'</strong>을 선사합니다. 계단형 입체 보행 테라스와 텐실 캐노피를 통해 실내외가 유기적으로 호흡하며 교육, 창작, 전시, 커뮤니티가 어우러지는 열린 복합문화플랫폼을 지향합니다.",
+        panelImage: "images/project2_independent.jpg",
+        detailImages: [
+            { src: "images/p2_perspective.jpg", title: "메인 조감도 및 테라스 프레임 (Main Perspective)" },
+            { src: "images/p2_sections.jpg", title: "종횡단면도 및 내부 프로그램 (Sections & Spatial Program)" }
         ]
     },
     {
         id: 3,
         title: "동행 (同行) : 숲에게 길을 묻다",
+        subtitle: "자연의 패턴과 인간의 동선이 공명하며 성장하는 입체 문화 거점",
         category: "cultural",
-        year: "Studio Project 03",
-        location: "도시 녹지축 연계 부지",
-        area: "지상 다층 복합문화시설",
-        structure: "철근콘크리트 + 다이아그리드(Diagrid) 입체 외피",
-        concept: "자연의 숲과 나무의 생장 패턴에서 착안한 기하학적 외피와 내부를 관통하는 붉은 수직 리본 동선이 특징입니다. 도시인들이 숲을 거닐듯 수직으로 유영하며 예술과 문화를 향유하고 서로 공명하는 입체적 문화 플랫폼입니다.",
-        images: [
-            "images/project3_accompany.jpg"
+        year: "스튜디오 설계 프로젝트 03",
+        location: "도시 녹지축 및 가로 연계 대상지",
+        area: "지상 7층, 지하 1층 복합문화시설",
+        structure: "철근콘크리트(RC) + 다이아그리드(Diagrid) 입체 외피 시스템",
+        specs: [
+            { label: "대지위치", val: "도시 녹지축 및 가로 연계 대상지" },
+            { label: "건축용도", val: "문화 및 집회시설, 근린생활시설, 전시/공연 플랫폼" },
+            { label: "구조시스템", val: "다이아그리드(Diagrid) 외피 + 중앙 코어 아트리움" },
+            { label: "핵심개념", val: "동행(同行), 공명(共鳴), 성장(成長)" },
+            { label: "주요공간", val: "수직 숲 아트리움, 붉은 나선 동선 리본, 옥상 전망정원" }
+        ],
+        concept: "숲속 나뭇가지와 유기적 생장 패턴에서 추출한 다이아그리드 외피가 건물을 부드럽게 감싸며, 내부는 지상부터 옥상 정원까지 연속적으로 상승하는 <strong>'붉은 수직 동선 리본'</strong>이 보이드 공간을 가로지릅니다.<br><br>방문객들은 수직으로 펼쳐진 숲길을 산책하듯 오르내리며 층마다 다른 예술 전시와 도시의 파노라마 조망을 경험합니다. 인공적인 건축물이 자연의 숲과 동행하며 사람과 사람, 예술과 도시가 서로 공명하고 성장하는 문화적 거점을 구축했습니다.",
+        panelImage: "images/project3_accompany.jpg",
+        detailImages: [
+            { src: "images/p3_perspective.jpg", title: "다이아그리드 외피 & 조감 투시도 (Perspective Views)" },
+            { src: "images/p3_section.jpg", title: "종단면도 및 보이드 수직 동선 체계 (Cross Section & Flow)" }
         ]
     }
 ];
@@ -48,31 +81,75 @@ function openProjectModal(id) {
 
     const modalBody = document.getElementById('modal-content-body');
     modalBody.innerHTML = `
-        <div style="margin-bottom: 1.5rem;">
-            <span style="color: var(--accent); font-size: 0.85rem; font-weight: 600;">${project.category.toUpperCase()} | ${project.year}</span>
-            <h2 style="font-family: var(--font-heading); font-size: 2rem; margin: 0.4rem 0 1rem 0;">${project.title}</h2>
+        <div style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1.2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                <span style="color: var(--accent); font-size: 0.85rem; font-weight: 700; letter-spacing: 1px;">${project.year}</span>
+                <span class="badge" style="background: var(--surface-hover);">${project.category.toUpperCase()}</span>
+            </div>
+            <h2 style="font-family: var(--font-heading); font-size: 2.2rem; margin: 0.4rem 0 0.4rem 0; color: #fff;">${project.title}</h2>
+            <p style="color: var(--accent); font-size: 1.05rem; font-weight: 500;">"${project.subtitle}"</p>
         </div>
 
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem; background: rgba(0,0,0,0.3); padding: 1.2rem; border-radius: var(--radius-sm); border: 1px solid var(--border);">
-            <div><strong>대지위치:</strong> <span style="color: var(--text-secondary);">${project.location}</span></div>
-            <div><strong>규모/면적:</strong> <span style="color: var(--text-secondary);">${project.area}</span></div>
-            <div style="grid-column: span 2;"><strong>구조 및 재료:</strong> <span style="color: var(--text-secondary);">${project.structure}</span></div>
-        </div>
-
+        <!-- 1. 패널 원본 보기 섹션 -->
         <div style="margin-bottom: 2rem;">
-            <h4 style="margin-bottom: 0.5rem; color: var(--accent);">설계 개념 (Design Statement)</h4>
-            <p style="color: var(--text-secondary); line-height: 1.8;">${project.concept}</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem;">
+                <h4 style="color: var(--accent); font-size: 1.1rem; display: flex; align-items: center; gap: 8px;">
+                    <span>📐</span> 건축 설계 패널 원본 (Full Board Presentation)
+                </h4>
+                <a href="${project.panelImage}" target="_blank" download style="color: var(--text-secondary); font-size: 0.85rem; text-decoration: none; padding: 4px 10px; background: rgba(255,255,255,0.06); border-radius: 4px; border: 1px solid var(--border);">
+                    전체화면 새 창 열기 ↗
+                </a>
+            </div>
+            <div style="position: relative; background: #000; border-radius: var(--radius-sm); border: 1px solid var(--border); overflow: hidden; text-align: center; max-height: 520px; overflow-y: auto;">
+                <img src="${project.panelImage}" style="width: 100%; display: block; object-fit: contain;" alt="${project.title} 패널 원본">
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.4rem; text-align: right;">* 스크롤하여 패널 전체 다이어그램 및 도면을 탐색할 수 있습니다.</p>
         </div>
 
-        <div style="display: flex; flex-direction: column; gap: 1.2rem;">
-            <h4 style="margin-bottom: 0.2rem; color: var(--accent);">주요 렌더링 및 다이어그램</h4>
-            ${project.images.map(img => `<img src="${img}" style="width: 100%; border-radius: 8px; border: 1px solid var(--border);" loading="lazy">`).join('')}
+        <!-- 2. 설계 개요 (Project Specifications) -->
+        <div style="margin-bottom: 2rem;">
+            <h4 style="margin-bottom: 0.8rem; color: var(--accent); font-size: 1.1rem; display: flex; align-items: center; gap: 8px;">
+                <span>📋</span> 설계 개요 (Project Outline & Specs)
+            </h4>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.8rem; background: var(--surface); padding: 1.3rem; border-radius: var(--radius-sm); border: 1px solid var(--border);">
+                ${project.specs.map(s => `
+                    <div style="display: flex; flex-direction: column; gap: 2px;">
+                        <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">${s.label}</span>
+                        <strong style="color: var(--text-primary); font-size: 0.95rem;">${s.val}</strong>
+                    </div>
+                `).join('')}
+            </div>
+        </div>
+
+        <!-- 3. 설계 의도 및 개념 (Design Concept) -->
+        <div style="margin-bottom: 2rem; background: rgba(217, 140, 77, 0.05); border-left: 3px solid var(--accent); padding: 1.4rem; border-radius: 0 var(--radius-sm) var(--radius-sm) 0;">
+            <h4 style="margin-bottom: 0.6rem; color: var(--accent); font-size: 1.1rem;">💡 설계 개념 및 프로세스 (Design Statement)</h4>
+            <div style="color: var(--text-secondary); line-height: 1.85; font-size: 0.95rem;">
+                ${project.concept}
+            </div>
+        </div>
+
+        <!-- 4. 주요 세부 다이어그램 및 렌더링 -->
+        <div style="display: flex; flex-direction: column; gap: 1.4rem; margin-bottom: 1.5rem;">
+            <h4 style="color: var(--accent); font-size: 1.1rem; display: flex; align-items: center; gap: 8px;">
+                <span>🔍</span> 주요 상세 도면 및 다이어그램 확대
+            </h4>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem;">
+                ${project.detailImages.map(img => `
+                    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; display: flex; flex-direction: column;">
+                        <img src="${img.src}" style="width: 100%; height: 220px; object-fit: cover;" loading="lazy" alt="${img.title}">
+                        <div style="padding: 0.8rem 1rem; font-size: 0.88rem; font-weight: 600; color: var(--text-secondary); border-top: 1px solid var(--border);">
+                            ${img.title}
+                        </div>
+                    </div>
+                `).join('')}
+            </div>
         </div>
         
-        <div style="margin-top: 2rem; text-align: right;">
-            <a href="#design-rationale" class="btn-secondary" onclick="closeProjectModal()" style="display: inline-flex; text-decoration: none;">
-                <span class="sparkle">✦</span> 관점별 핵심 설계 해설 보기 ↗
-            </a>
+        <div style="margin-top: 2rem; padding-top: 1.2rem; border-top: 1px solid var(--border); text-align: right;">
+            <button class="btn-primary" onclick="closeProjectModal()" style="cursor: pointer; border: none;">
+                확인 및 닫기
+            </button>
         </div>
     `;
 
